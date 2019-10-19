@@ -2,4 +2,5 @@
 - [PoetsArtists](https://www.poetsandartists.com/)
 
 ## Content
-- [Vita](vita)
+- [Vita](Vita/)
+- [Statement](Artist-Statement/)
